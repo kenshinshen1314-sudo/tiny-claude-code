@@ -1,0 +1,14 @@
+.env
+mcp_servers/filesystem-server-ts/node_modules
+test_output/
+myapp.egg-info/
+myapp/
+mcp-servers/
+.vscode/
+.transactions/
+.team/
+.tasks/
+.pytest_cache/
+.transactions/
+.transcripts/
+
