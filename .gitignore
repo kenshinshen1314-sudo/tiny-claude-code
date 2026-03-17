@@ -11,4 +11,6 @@ mcp-servers/
 .pytest_cache/
 .transactions/
 .transcripts/
+__pycache__/
+
 

@@ -160,10 +160,12 @@ class TeammateManager:
         if member:
             if member["status"] not in ("idle", "shutdown"):
                 return f"Error: '{name}' is currently {member['status']}"
+            # Preserve existing role and prompt when re-spawning
+            role = member.get("role", role)
+            prompt = member.get("prompt", prompt)
             member["status"] = "working"
-            # Preserve existing role, don't overwrite
         else:
-            member = {"name": name, "role": role, "status": "working"}
+            member = {"name": name, "role": role, "status": "working", "prompt": prompt}
             self.config["members"].append(member)
         self._save_config()
         thread = threading.Thread(
