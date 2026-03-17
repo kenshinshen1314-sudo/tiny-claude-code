@@ -3,6 +3,7 @@ mcp_servers/filesystem-server-ts/node_modules
 test_output/
 myapp.egg-info/
 myapp/
+notification_system/
 mcp-servers/
 .vscode/
 .transactions/

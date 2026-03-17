@@ -1,0 +1,23 @@
+{
+  "worktrees": [
+    {
+      "name": "auth-refactor",
+      "path": "/Users/kenshin/Projects/tiny-claude-code/.worktrees/auth-refactor",
+      "branch": "wt/auth-refactor",
+      "task_id": 28,
+      "status": "removed",
+      "created_at": 1773715867.215072,
+      "removed_at": 1773716026.209964
+    },
+    {
+      "name": "ui-login",
+      "path": "/Users/kenshin/Projects/tiny-claude-code/.worktrees/ui-login",
+      "branch": "wt/ui-login",
+      "task_id": 29,
+      "status": "removed",
+      "created_at": 1773715867.251827,
+      "kept_at": 1773715958.579603,
+      "removed_at": 1773716220.047413
+    }
+  ]
+}

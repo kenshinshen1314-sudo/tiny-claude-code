@@ -1,0 +1,11 @@
+{"event": "worktree.create.before", "ts": 1773715867.146392, "task": {"id": 28}, "worktree": {"name": "auth-refactor", "base_ref": "main"}}
+{"event": "worktree.create.after", "ts": 1773715867.215895, "task": {"id": 28}, "worktree": {"name": "auth-refactor", "path": "/Users/kenshin/Projects/tiny-claude-code/.worktrees/auth-refactor", "branch": "wt/auth-refactor", "status": "active"}}
+{"event": "worktree.create.before", "ts": 1773715867.216084, "task": {"id": 29}, "worktree": {"name": "ui-login", "base_ref": "main"}}
+{"event": "worktree.create.after", "ts": 1773715867.25245, "task": {"id": 29}, "worktree": {"name": "ui-login", "path": "/Users/kenshin/Projects/tiny-claude-code/.worktrees/ui-login", "branch": "wt/ui-login", "status": "active"}}
+{"event": "worktree.keep", "ts": 1773715958.580466, "task": {"id": 29}, "worktree": {"name": "ui-login", "path": "/Users/kenshin/Projects/tiny-claude-code/.worktrees/ui-login", "status": "kept"}}
+{"event": "worktree.remove.before", "ts": 1773716026.162176, "task": {"id": 28}, "worktree": {"name": "auth-refactor", "path": "/Users/kenshin/Projects/tiny-claude-code/.worktrees/auth-refactor"}}
+{"event": "task.completed", "ts": 1773716026.209845, "task": {"id": 28, "subject": "Backend authentication", "status": "completed"}, "worktree": {"name": "auth-refactor"}}
+{"event": "worktree.remove.after", "ts": 1773716026.210062, "task": {"id": 28}, "worktree": {"name": "auth-refactor", "path": "/Users/kenshin/Projects/tiny-claude-code/.worktrees/auth-refactor", "status": "removed"}}
+{"event": "worktree.remove.before", "ts": 1773716219.992126, "task": {"id": 29}, "worktree": {"name": "ui-login", "path": "/Users/kenshin/Projects/tiny-claude-code/.worktrees/ui-login"}}
+{"event": "task.completed", "ts": 1773716220.04729, "task": {"id": 29, "subject": "Frontend login page", "status": "completed"}, "worktree": {"name": "ui-login"}}
+{"event": "worktree.remove.after", "ts": 1773716220.047531, "task": {"id": 29}, "worktree": {"name": "ui-login", "path": "/Users/kenshin/Projects/tiny-claude-code/.worktrees/ui-login", "status": "removed"}}
